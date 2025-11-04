@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avisos TCC - 3º Informática</title>
+    <!-- Carregando Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carregando a fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Aplicando a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <div class="container mx-auto max-w-4xl p-6 py-12">
+
+        <!-- Cabeçalho -->
+        <header class="text-center mb-12">
+            <h1 class="text-3xl sm:text-4xl font-bold text-blue-800">Avisos Importantes: TCC</h1>
+            <p class="text-lg sm:text-xl text-gray-600 mt-2">Para o 3º Ano de Informática para Internet</p>
+        </header>
+
+        <!-- Seção do Calendário -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center text-gray-800 mb-2">Calendário Atualizado e Final</h2>
+            <p class="text-xl text-center text-gray-600 mb-6 font-semibold">Novembro 2025</p>
+
+            <div class="overflow-x-auto">
+                <div class="min-w-max"> <!-- MODIFICADO: De min-w-full para min-w-max para forçar o scroll corretamente -->
+                    <!-- Cabeçalho dos dias da semana -->
+                    <div class="grid grid-cols-7 gap-2 text-center font-semibold text-gray-600 mb-3 text-sm">
+                        <div>Dom</div>
+                        <div>Seg</div>
+                        <div>Ter</div>
+                        <div>Qua</div>
+                        <div>Qui</div>
+                        <div>Sex</div>
+                        <div>Sáb</div>
+                    </div>
+
+                    <!-- Dias do calendário -->
+                    <div class="grid grid-cols-7 gap-1 md:gap-2">
+                        <!-- Dias em branco antes do dia 1 (Novembro 2025 começa num Sábado) -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2"></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 1 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">1</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Restante dos dias -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">2</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">3</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">4</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">5</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">6</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">7</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">8</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">9</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">10</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 11 - Entrega Documento -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border-2 border-green-600 bg-green-100 rounded-lg shadow-inner flex flex-col justify-between"> <!-- MODIFICADO: p-1 sm:p-2 -->
+                            <span class="text-sm font-bold">11</span>
+                            <div class="text-xs font-bold text-green-800 leading-tight">
+                                ENTREGA FINAL
+                                <span class="font-medium block">Doc TCC</span>
+                            </div>
+                        </div>
+                        
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">12</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">13</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">14</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">15</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">16</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">17</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 18 - Ensaio -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border-2 border-yellow-500 bg-yellow-100 rounded-lg shadow-inner flex flex-col justify-between"> <!-- MODIFICADO: p-1 sm:p-2 -->
+                            <span class="text-sm font-bold">18</span>
+                            <span class="text-xs font-semibold text-yellow-800">ENSAIO</span>
+                        </div>
+                        
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">19</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">20</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 21 - Ensaio -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border-2 border-yellow-500 bg-yellow-100 rounded-lg shadow-inner flex flex-col justify-between"> <!-- MODIFICADO: p-1 sm:p-2 -->
+                            <span class="text-sm font-bold">21</span>
+                            <span class="text-xs font-semibold text-yellow-800">ENSAIO</span>
+                        </div>
+                        
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">22</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">23</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">24</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 25 - Apresentação Grupo B -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border-2 border-blue-600 bg-blue-100 rounded-lg shadow-inner flex flex-col justify-between"> <!-- MODIFICADO: p-1 sm:p-2 -->
+                            <span class="text-sm font-bold">25</span>
+                            <span class="text-xs font-bold text-blue-800">TCC GRUPO B</span>
+                        </div>
+                        
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">26</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">27</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        
+                        <!-- Dia 28 - Apresentação Grupo A -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border-2 border-blue-600 bg-blue-100 rounded-lg shadow-inner flex flex-col justify-between"> <!-- MODIFICADO: p-1 sm:p-2 -->
+                            <span class="text-sm font-bold">28</span>
+                            <span class="text-xs font-bold text-blue-800">TCC GRUPO A</span>
+                        </div>
+                        
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">29</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                        <div class="h-16 md:h-20 p-1 sm:p-2 border border-gray-200 rounded-lg bg-gray-50"><span class="text-sm font-medium">30</span></div> <!-- MODIFICADO: p-1 sm:p-2 -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legenda -->
+            <div class="mt-6 flex flex-col sm:flex-row justify-center items-center flex-wrap gap-4 sm:gap-6 text-sm">
+                <div class="flex items-center">
+                    <span class="w-4 h-4 rounded-full bg-green-500 border border-green-600 mr-2"></span>
+                    <span>Entrega de Documento</span>
+                </div>
+                <div class="flex items-center">
+                    <span class="w-4 h-4 rounded-full bg-blue-500 border border-blue-600 mr-2"></span>
+                    <span>Apresentações Finais (TCC)</span>
+                </div>
+            </div>
+
+            <!-- Detalhes da Entrega -->
+            <div class="mt-6 bg-green-50 border border-green-200 p-4 rounded-lg text-center">
+                <h4 class="font-semibold text-green-900">Atenção - Dia 11/11:</h4>
+                <p class="text-sm text-green-800">Enviar a versão final do documento TCC (.doc/.docx e .pdf) para o e-mail: <strong class="font-bold">ari.neto.t@gmail.com</strong></p>
+            </div>
+        </section>
+
+        <!-- Seção de Atividades (Plano de Ação) -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6">Plano de Ação: Próximos Passos</h2>
+            <div class="space-y-5">
+                <!-- Atividade 1 -->
+                <div class="bg-blue-50 border border-blue-200 p-5 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-900 mb-2">1. Validar Correções</h3>
+                    <p class="text-gray-700">Com base nos feedbacks dos ensaios já realizados, verifiquem se *todas* as alterações e sugestões foram aplicadas corretamente na apresentação e no documento. Este é o momento de polir os detalhes finais.</p>
+                </div>
+                <!-- Atividade 2 -->
+                <div class="bg-blue-50 border border-blue-200 p-5 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-900 mb-2">2. Ensaiar até a Perfeição</h3>
+                    <p class="text-gray-700">Ensaiem individualmente e, principalmente, em grupo. O objetivo é que a apresentação flua naturalmente, as transições sejam suaves e todos os membros demonstrem total domínio do tempo e do conteúdo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Dicas -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6">Dicas de Ouro para a Apresentação</h2>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Domine o Conteúdo</h4>
+                        <p class="text-gray-600">Saiba mais do que você vai falar. Isso dá confiança e prepara para perguntas inesperadas.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Slides são um Guia, não um Roteiro</h4>
+                        <p class="text-gray-600">Use tópicos, imagens e gráficos. Evite paredes de texto. O público deve olhar para você, não para a tela.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Fale com Clareza e Paixão</h4>
+                        <p class="text-gray-600">Evite falar rápido demais. Module sua voz e mostre entusiasmo pelo seu projeto. Se você não parecer interessado, por que a banca estaria?</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Postura e Contato Visual</h4>
+                        <p class="text-gray-600">Mantenha uma postura confiante e olhe para a banca e para o público. Isso cria conexão e demonstra segurança.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Gerencie o Tempo</h4>
+                        <p class="text-gray-600">Ensaie cronometrando o tempo. É fundamental terminar dentro do limite estabelecido, sem correrias ou cortes.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Conheça sua Audiência</h4>
+                        <p class="text-gray-600">Adapte sua linguagem. Explique termos técnicos de forma simples. A banca sabe o assunto, mas você deve ser claro para todos.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Prepare-se para Perguntas</h4>
+                        <p class="text-gray-600">Pense nas perguntas mais difíceis que a banca pode fazer e prepare as respostas. É melhor ser pego de surpresa no ensaio do que na hora.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                        <h4 class="font-semibold">Verificação Técnica</h4>
+                        <p class="text-gray-600">Chegue cedo. Teste o projetor, os slides, vídeos e o áudio. Não deixe que problemas técnicos atrapalhem seu desempenho.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seção Dicas para Manter a Calma -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mt-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-6">Dicas para Manter a Calma</h2>
+            <ul class="space-y-4">
+                <!-- Tip 1: Respirar Fundo -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Respire Fundo</h4>
+                        <p class="text-gray-600">Antes de começar e durante pausas, respire lenta e profundamente. Isso oxigena o cérebro e reduz a ansiedade.</p>
+                    </div>
+                </li>
+                <!-- Tip 2: Nervosismo é Normal -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Nervosismo é Normal</h4>
+                        <p class="text-gray-600">Aceite que é normal ficar nervoso. Use essa energia como entusiasmo pelo seu trabalho, não como medo.</p>
+                    </div>
+                </li>
+                <!-- Tip 3: Foco no Agora -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Concentre-se no Agora</h4>
+                        <p class="text-gray-600">Não pense no que já falou ou no que vem a seguir. Foque apenas no slide e na frase que está dizendo no momento.</p>
+                    </div>
+                </li>
+                <!-- Tip 4: Conheça seu Início -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Saiba de Cor o Primeiro Minuto</h4>
+                        <p class="text-gray-600">Saber exatamente como começar dá um impulso de confiança que o levará pelo resto da apresentação.</p>
+                    </div>
+                </li>
+                <!-- Tip 5: Água -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Tenha Água por Perto</h4>
+                        <p class="text-gray-600">Um gole de água pode ajudar a acalmar a garganta seca e lhe dá uma pausa natural para organizar os pensamentos.</p>
+                    </div>
+                </li>
+                <!-- Tip 6: A Banca é Aliada -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Lembre-se: A Banca é Aliada</h4>
+                        <p class="text-gray-600">Eles não estão ali para te derrubar. Eles querem ver você ter sucesso e estão interessados no seu trabalho.</p>
+                    </div>
+                </li>
+                <!-- Tip 7: Pause -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Faça Pausas Estratégicas</h4>
+                        <p class="text-gray-600">Não tenha medo do silêncio. Pausar após um ponto importante dá tempo para o público absorver e para você respirar.</p>
+                    </div>
+                </li>
+                <!-- Tip 8: Domínio -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+<div>
+                        <h4 class="font-semibold">Você Sabe Mais que a Plateia</h4>
+                        <p class="text-gray-600">Lembre-se que você é o especialista no seu projeto. Você passou meses trabalhando nisso. Confie no seu conhecimento.</p>
+                    </div>
+                </li>
+                <!-- Tip 9: Erros -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Se Errar, Siga em Frente</h4>
+                        <p class="text-gray-600">Se gaguejar ou pular uma parte, não peça desculpas. Apenas corrija-se calmamente e continue. Provavelmente ninguém notará.</p>
+                    </div>
+                </li>
+                <!-- Tip 10: Visualização -->
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-green-600 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold">Visualize o Sucesso</h4>
+                        <p class="text-gray-600">Nos dias anteriores, feche os olhos e imagine-se fazendo uma apresentação calma, confiante e bem-sucedida.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seção Tarefas para Hoje -->
+        <section class="bg-red-50 border-2 border-red-500 p-6 md:p-8 rounded-2xl shadow-xl mt-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-red-900 mb-2">Foco nas Tarefas</h2>
+            <p class="text-base sm:text-lg text-red-800 font-semibold mb-6">
+                Datas de foco sugeridas: <br>
+                <span class="font-bold text-red-900">Grupo B:</span> 04/11 e 11/11 <br>
+                <span class="font-bold text-red-900">Grupo A:</span> 07/11 e 14/11
+            </p>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-red-700 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold text-red-800">Finalizar Slides</h4>
+                        <p class="text-gray-700">Aplicar todas as correções de feedback nos slides da apresentação.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-red-700 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold text-red-800">Finalizar o Site</h4>
+                        <p class="text-gray-700">Concluir o desenvolvimento e garantir que o site do projeto esteja 100% funcional.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-red-700 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold text-red-800">Finalizar Documento (Entrega dia 11/11)</h4>
+                        <p class="text-gray-700">Preparar os arquivos .doc e .pdf finais para a entrega no dia 11/11.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 text-red-700 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-semibold text-red-800">Ensaiar Muito</h4>
+                        <p class="text-gray-700">Praticar a apresentação (individualmente e em grupo) repetidamente.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="text-center mt-12">
+            <p class="text-gray-600 font-semibold">Boa sorte a todos os grupos!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
